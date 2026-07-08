@@ -1,0 +1,6 @@
+{
+  "name": "Resmî Gazete & Mevzuat Bülteni",
+  "description": "Türkiye Cumhuriyeti Resmî Gazetesi, Kanunlar, Kararnameler, KVKK ve Rekabet Kurumu kararlarının kapsamlı takip ve özetleme platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
